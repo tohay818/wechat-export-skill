@@ -1,0 +1,10 @@
+# Runtime tools (downloaded automatically)
+tools/
+
+# Working directories
+work/
+*.json
+
+# Python
+__pycache__/
+*.pyc
